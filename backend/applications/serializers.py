@@ -1,0 +1,1 @@
+# Serializers are defined in the users app 
